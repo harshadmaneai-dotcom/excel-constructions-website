@@ -9,3 +9,6 @@ next-env.d.ts
 .website-factory/
 tsconfig.tsbuildinfo
 .freebuff/
+
+.vercel
+.env*

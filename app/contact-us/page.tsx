@@ -82,7 +82,6 @@ export default function ContactPage() {
             <iframe
               title="Map of Excel Constructions & Interior Designers, 1995 Madiwale Colony, Sadashiv Peth, Pune 411030"
               src={site.mapEmbed}
-              loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
             />
